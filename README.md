@@ -9,6 +9,7 @@
 |  |
 | ------- |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/DhanyaaBhaskar/leetcodesolution/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [2574-left-and-right-sum-differences](https://github.com/DhanyaaBhaskar/leetcodesolution/tree/master/2574-left-and-right-sum-differences) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/DhanyaaBhaskar/leetcodesolution/tree/master/2798-number-of-employees-who-met-the-target) |
 ## Linked List
 |  |
@@ -43,4 +44,8 @@
 |  |
 | ------- |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/DhanyaaBhaskar/leetcodesolution/tree/master/1910-remove-all-occurrences-of-a-substring) |
+## Prefix Sum
+|  |
+| ------- |
+| [2574-left-and-right-sum-differences](https://github.com/DhanyaaBhaskar/leetcodesolution/tree/master/2574-left-and-right-sum-differences) |
 <!---LeetCode Topics End-->
